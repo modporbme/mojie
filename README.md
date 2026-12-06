@@ -11,12 +11,12 @@ mojie魔戒机场官网地址</br>
 
 
 
-2026最新好用的机场推荐与节点分享：[https://github.com/modporbme/Global-VPN-SpeedUp](https://github.com/modporbme/Global-VPN-SpeedUp)</br>
+2026最新好用的机场推荐与节点分享：[https://github.com/misayaruo/Global-VPN-SpeedUp](https://github.com/misayaruo/Global-VPN-SpeedUp)</br>
 ## Telegram VPN 机场福利社 #AD
 [机场抽奖群](https://t.me/kateyun_org)｜[机场聊天群](https://t.me/kateyun_org)｜[机场体验群](https://t.me/kateyun_org)</br>
 
 ## 简介
-“魔戒”是一款专业的网络链路优化服务，支持全球 86 ~~接入点并且配有[美国家宽](https://github.com/modporbme/mojie#1%E7%BE%8E%E5%9B%BD)，[香港家宽](https://github.com/modporbme/mojie#2%E9%A6%99%E6%B8%AF)，[台湾家宽](https://github.com/modporbme/mojie#3%E5%8F%B0%E6%B9%BE)，[日本家宽](https://github.com/modporbme/mojie#4%E6%97%A5%E6%9C%AC)，[韩国家宽](https://github.com/modporbme/mojie#5%E9%9F%A9%E5%9B%BD)，马来西亚家宽~~。旨在为跨境办公、海外学术搜索及影音爱好者提供稳定的网络加速支持。
+“魔戒”是一款专业的网络链路优化服务，支持全球 86 ~~接入点并且配有[美国家宽](https://github.com/misayaruo/mojie#1%E7%BE%8E%E5%9B%BD)，[香港家宽](https://github.com/misayaruo/mojie#2%E9%A6%99%E6%B8%AF)，[台湾家宽](https://github.com/misayaruo/mojie#3%E5%8F%B0%E6%B9%BE)，[日本家宽](https://github.com/misayaruo/mojie#4%E6%97%A5%E6%9C%AC)，[韩国家宽](https://github.com/misayaruo/mojie#5%E9%9F%A9%E5%9B%BD)，马来西亚家宽~~。旨在为跨境办公、海外学术搜索及影音爱好者提供稳定的网络加速支持。
 ## 魔戒机场邀请码
 
 
@@ -33,7 +33,7 @@ QPB5cCmr
 TRUST20
 ```
 免费期结束后，新户首单年费可用一次折扣码，可~~168元/年~~，XX元/年，优惠购买一年使用时间。  
-![image](https://github.com/modporbme/mojie/blob/main/mojie/photo_2026-07-07_10-46-17.jpg?raw=true)
+![image](https://github.com/misayaruo/mojie/blob/main/mojie/photo_2026-07-07_10-46-17.jpg?raw=true)
 ## 套餐
 | 流量大小        | 价格   | 类型   | 支持流媒体 | 不限制人数 | 不限制时间 | 不限制速度 | 备注         |
 |-----------------|--------|--------|------------|------------|------------|------------|--------------|
@@ -52,22 +52,22 @@ TRUST20
 超高清支持： 优化了对主流 4K/8K 视频流媒体的传输效率，延迟极低。</br>
 ## 📊 性能实测与分析  
 #### 1.晚高峰测速表现  
-![image](https://github.com/modporbme/mojie/blob/main/mojie/MiaoKo-%20.%20.cc-7737-speed.png?raw=ture)  
+![image](https://github.com/misayaruo/mojie/blob/main/mojie/MiaoKo-%20.%20.cc-7737-speed.png?raw=ture)  
 #### 2.流媒体解锁报告       
-![image](https://github.com/modporbme/mojie/blob/main/mojie/MiaoKo-%20.%20.cc-5631-test.png?raw=ture)    
+![image](https://github.com/misayaruo/mojie/blob/main/mojie/MiaoKo-%20.%20.cc-5631-test.png?raw=ture)    
 #### 3.落地入口分析        
-![image](https://github.com/modporbme/mojie/blob/main/mojie/MiaoKo-%20.%20.cc-6461-analyze.png?raw=ture)
+![image](https://github.com/misayaruo/mojie/blob/main/mojie/MiaoKo-%20.%20.cc-6461-analyze.png?raw=ture)
 #### 4.家宽纯净度分析     
 ##### 1.美国              
-![image](https://github.com/modporbme/mojie/blob/main/mojie/IPPure-1781234465268.png?raw=ture)  
+![image](https://github.com/misayaruo/mojie/blob/main/mojie/IPPure-1781234465268.png?raw=ture)  
 ##### 2.香港               
-![image](https://github.com/modporbme/mojie/blob/main/mojie/IPPure-1781234508008.png?raw=ture)  
+![image](https://github.com/misayaruo/mojie/blob/main/mojie/IPPure-1781234508008.png?raw=ture)  
 ##### 3.台湾               
-![image](https://github.com/modporbme/mojie/blob/main/mojie/IPPure-1781234555188.png?raw=ture)  
+![image](https://github.com/misayaruo/mojie/blob/main/mojie/IPPure-1781234555188.png?raw=ture)  
 ##### 4.日本               
-![image](https://github.com/modporbme/mojie/blob/main/mojie/IPPure-1781234584653.png?raw=ture)  
+![image](https://github.com/misayaruo/mojie/blob/main/mojie/IPPure-1781234584653.png?raw=ture)  
 ##### 5.韩国               
-![image](https://github.com/modporbme/mojie/blob/main/mojie/IPPure-1781234622676.png?raw=ture)  
+![image](https://github.com/misayaruo/mojie/blob/main/mojie/IPPure-1781234622676.png?raw=ture)  
 #### 5.服务器状态整理
 <details>
 <summary><strong>点击展开服务器列表</strong></summary>   
@@ -156,7 +156,7 @@ TRUST20
 | BR  | 🇧🇷 BRA·巴西01 ³ˣ                             | TROJAN | x3.0 | 在线  | 56% |
 | AE  | 🇦🇪 ARE·阿联酋01 ³ˣ                            | TROJAN | x3.0 | 在线  | 56% |
 | 未分组 | 🇨🇳如遇节点失效，请尝试更新订阅                           | VMESS  | x3.0 | 维护中 | —   |
-| 未分组 | 🇨🇳永久地址：[WWW.MOJIE.WIKI](https://github.com/modporbme/mojie) | VMESS  | x3.0 | 维护中 | —   |
+| 未分组 | 🇨🇳永久地址：[WWW.MOJIE.WIKI](https://github.com/misayaruo/mojie) | VMESS  | x3.0 | 维护中 | —   |
 | 未分组 | 🇨🇳大陆访问：v13.v2ny.me                         | VMESS  | x3.0 | 维护中 | —   |
 | 未分组 | 🇨🇳[官方]👇Telegram群组👇                       | VMESS  | x3.0 | 维护中 | —   |
 | 未分组 | 🇨🇳欢迎加入👉@V2NAIUN👈                         | VMESS  | x3.0 | 维护中 | —   |
